@@ -1,0 +1,211 @@
+/* Configurações Gerais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Menu de Navegação */
+header {
+    background-color: #1b4332; /* Verde escuro institucional */
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #52b788; /* Verde claro destaque */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #52b788;
+}
+
+/* Banner Principal (Hero) */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1920') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding-top: 80px; /* Desconto do menu fixo */
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #d8f3dc;
+}
+
+.btn {
+    background-color: #52b788;
+    color: #1b4332;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background 0.3s, transform 0.2s;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #74c69d;
+    transform: translateY(-2px);
+}
+
+/* Cards de Pilares */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin: -50px auto 60px auto; /* Faz os cards sobreporem levemente o banner */
+    position: relative;
+    z-index: 10;
+}
+
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-top: 5px solid #2d6a4f;
+}
+
+.card h3 {
+    color: #1b4332;
+    margin-bottom: 15px;
+}
+
+/* Seção Sobre o Tema */
+.about-section {
+    background-color: #edf2f4;
+    padding: 80px 0;
+}
+
+.about-text h2 {
+    color: #1b4332;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: #4a4a4a;
+}
+
+/* Seção de Tecnologia */
+.tech-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.tech-section h2 {
+    color: #1b4332;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.tech-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.tech-item {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 280px;
+    max-width: 500px;
+    text-align: left;
+}
+
+.tech-item h4 {
+    color: #2d6a4f;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1b4332;
+    color: #b7e4c7;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 14px;
+}
+
+/* Responsividade Básica para Celulares */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+    }
+    .hero-content h1 {
+        font-size: 28px;
+    }
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+
